@@ -7,7 +7,7 @@ def main():
     # Konfiguration
     ignore_patterns = ["\\.git\\", "\\.venv\\", "\\.env\\", "\\__pycache__\\", "\\node_modules\\"]
     secret_patterns = [
-        (r"(PRIVATE KEY|API KEY|SECRET|ACCESS KEY|PASSWORD)", "\1"),
+        (r"(PRIVATE KEY|API KEY|SECRET|ACCESS KEY|PASSWORD)", "*****"),
         (r"ghp_[a-zA-Z0-9]{36}", "ghp_*****"),
         (r"sk-[a-zA-Z0-9]{24,}", "sk-*****"),
         (r"AKIA[0-9A-Z]{16}", "AKIA*****"),
@@ -19,6 +19,7 @@ def main():
         sys.exit(1)
 
     target_dir = Path(sys.argv[1]).resolve()
+    script_path = Path(__file__).resolve()
 
     for root, dirs, files in os.walk(target_dir):
         # Verzeichnisse ignorieren
@@ -29,6 +30,10 @@ def main():
 
             # Dateitypen ignorieren
             if any(file_path.suffix.lower() in ext for ext in [".gguf", ".safetensors", ".bin", ".log"]):
+                continue
+
+            # Selbst-Scanning verhindern
+            if file_path == script_path:
                 continue
 
             try:

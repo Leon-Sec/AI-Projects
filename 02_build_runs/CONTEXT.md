@@ -1,5 +1,5 @@
-﻿# 02 Build Runs (ICM Stage 2)
+﻿# 02 Build Runs (ICM Stage 2 – Run 2)
 
-- **Aktiver Run:** `secret_audit` aus `01_inbox_specs/secret-audit-spec.md`
+- **Aktiver Run:** Nachbesserung von `projects/secret-audit/secret_audit.py` gemäß `03_review_checks/secret-audit-review.md`
 - **Zielordner:** `projects/secret-audit/`
-- **Check:** Diff im Editor prüfen, CLI-Lauf im Terminal freigeben, keine externen Dependencies.
+- **Kernpunkte:** Self-Exclusion der eigenen Skriptdatei (`secret_audit.py`), saubere und sichtbare `Masked:`-Ausgabe, keine externen Abhängigkeiten.
