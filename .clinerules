@@ -1,0 +1,8 @@
+﻿# Agentic Workflow Rules (.clinerules)
+
+- **Diff-First & Minimal Scope:** Ändere nur Dateien, die für den aktuellen Task nötig sind. Keine unaufgeforderten Refactors in fremden Modulen.
+- **Plan vor Code:** Skizziere bei mehrteiligen Tasks zuerst kurz den Plan und die betroffenen Dateien, bevor du schreibst.
+- **Security & Secrets:** Schreibe niemals API-Keys, Tokens, Passwörter oder Private Keys in Code, Prompts, Logs oder Test-Fixtures. Beachte `.clineignore` und `.gitignore`.
+- **Human-in-the-Loop:** Destruktive Befehle, Löschungen, Systemänderungen oder Netzwerkzugriffe auf externe Ziele immer klar benennen und freigeben lassen.
+- **Verifikation:** Nach Code-Änderungen immer einen konkreten Prüfschritt (Syntax-/Unit-/CLI-Test oder Diff-Check) vorschlagen oder ausführen.
+- **Sprache:** Antworte auf Deutsch; Code-Kommentare und Bezeichner klar und konsistent.
