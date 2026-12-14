@@ -1,0 +1,24 @@
+# Secrets & Keys niemals in den Agent-Kontext laden
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+credentials.json
+.ssh/
+
+# Riesige Ordner & Binärdateien ausblenden
+.git/
+.venv/
+venv/
+node_modules/
+models/
+cache/
+logs/
+*.gguf
+*.safetensors
+*.bin
+*.log

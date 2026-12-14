@@ -1,0 +1,47 @@
+# Secrets & lokale Konfiguration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+credentials.json
+
+# Python & virtuelle Umgebungen
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Node / Web / Tooling
+node_modules/
+.next/
+out/
+coverage/
+
+# KI-Modelle, Caches & Logs
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.onnx
+models/
+cache/
+logs/
+*.log
+
+# OS & Editor-Reste
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
